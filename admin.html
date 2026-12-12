@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Administration | Sam's Book Reviews</title>
+    <link rel="stylesheet" href="css/styles.css" type="text/css">
+    <script type="module" src="js/admin.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <a class="site-logo" href="index.html" aria-label="Sam's Book Reviews home">
+                <img src="imgs/logo.svg" alt="" width="130" height="130">
+            </a>
+            <div class="header-navs">
+                <nav class="nav" aria-label="Main navigation">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="admin.html" aria-current="page">Admin</a></li>
+                    </ol>
+                </nav>
+            </div>
+        </header>
+
+        <main class="admin-content">
+            <nav class="admin-subnav" aria-label="Administration pages">
+                <ul>
+                    <li><a href="login.html">Log in</a></li>
+                    <li><a href="add-genre.html">Genres</a></li>
+                    <li><a href="add-author.html">Authors</a></li>
+                    <li><a href="add-review.html">Reviews</a></li>
+                </ul>
+            </nav>
+            <h1>Administration</h1>
+            <p id="admin-message" data-page-status role="status" aria-live="polite">Checking your sign-in…</p>
+            <button type="button" id="sign-out-button" hidden>Sign out</button>
+            <section class="admin-links" aria-label="Add content">
+                <a class="admin-link-card" href="add-author.html">
+                    <h2>Add an author</h2>
+                    <p>Create an author record.</p>
+                </a>
+                <a class="admin-link-card" href="add-genre.html">
+                    <h2>Add a genre</h2>
+                    <p>Create a genre record.</p>
+                </a>
+                <a class="admin-link-card" href="add-review.html">
+                    <h2>Add a review</h2>
+                    <p>Create a book review.</p>
+                </a>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Login | Sam's Book Reviews</title>
+    <link rel="stylesheet" href="css/styles.css" type="text/css">
+    <script type="module" src="js/login.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <a class="site-logo" href="index.html" aria-label="Sam's Book Reviews home">
+                <img src="imgs/logo.svg" alt="" width="130" height="130">
+            </a>
+            <div class="header-navs">
+                <nav class="nav" aria-label="Main navigation">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="login.html">Admin</a></li>
+                    </ol>
+                </nav>
+            </div>
+        </header>
+
+        <main class="login-content">
+            <nav class="admin-subnav" aria-label="Administration pages">
+                <ul>
+                    <li><a href="login.html" aria-current="page">Log in</a></li>
+                    <li><a href="add-genre.html">Genres</a></li>
+                    <li><a href="add-author.html">Authors</a></li>
+                    <li><a href="add-review.html">Reviews</a></li>
+                </ul>
+            </nav>
+            <h1>Admin Login</h1>
+            <p>Sign in with your administrator email and password.</p>
+            <form class="login-form" id="login-form">
+                <label for="email">
+                    Email
+                    <input id="email" name="email" type="email" autocomplete="username" required>
+                </label>
+                <label for="password">
+                    Password
+                    <input id="password" name="password" type="password" autocomplete="current-password" required>
+                </label>
+                <button type="submit" id="login-button">Sign in</button>
+                <p class="form-message" id="login-message" role="status" aria-live="polite"></p>
+            </form>
+        </main>
+    </div>
+</body>
+</html>

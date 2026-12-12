@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sam's Book Reviews</title>
+    <link rel="stylesheet" href="css/styles.css" type="text/css">
+    <script type="module" src="js/script.js"></script>
+</head>
+
+<body>
+
+    
+    <div class="wrapper">
+        <header class="header">
+            <a class="site-logo" href="index.html" aria-label="Sam's Book Reviews home">
+                <img src="imgs/logo.svg" alt="" width="130" height="130">
+            </a>
+            <nav class="nav" aria-label="Main navigation">
+                <ol>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="login.html">Admin</a></li>
+                </ol>
+            </nav>
+        </header>
+
+        
+        <div class="columns">
+            <div class="left-column">
+                <div class="about-box">
+                    <h3>About the Reader</h3>
+                    <p>Samantha Capobianco</p>
+                    <p><span>@samreads</span></p>
+                </div>
+                <div class="about-box">
+                    <p><span>Design student by day, serial page-turner by night.</span></p>
+                    <p>Welcome to my corner of the internet. I’m Sam, a graphic designer with 
+                        a soft spot for atmospheric world-building, messy characters, and stories 
+                        that linger long after the final page. Here you’ll find spoiler-free 
+                        reviews and honest thoughts on everything from speculative sci-fi to 
+                        rainy-day mysteries. Grab a mug and stay a while.</p>
+                </div>
+                <div class="about-box">
+                    <h3>Favourite Genres & Tropes</h3>
+                    <ol class="favs">
+                        <li>fiction</li>
+                        <li>science fiction</li>
+                        <li>lgbtqia+</li>
+                        <li>fantasy</li>
+                        <li>thriller</li>
+                    </ol>
+                    <ol class="favs" id="outlined">
+                        <li>quest</li>
+                        <li>fish out of water</li>
+                        <li>found family</li>
+                        <li>dual timelines</li>
+                        <li>unreliable narrator</li>
+                    </ol>
+                </div>
+
+            </div>
+
+            <div class="right-column">
+                <div class="main">
+                    <h1>Book Reviews</h1>
+                    <p id="reviews-status" role="status" aria-live="polite">Loading reviews…</p>
+                    <div id="reviews-list"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+</body>
+</html>

@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Author | Sam's Book Reviews</title>
+    <link rel="stylesheet" href="css/styles.css" type="text/css">
+    <script type="module" src="js/add-author.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <a class="site-logo" href="index.html" aria-label="Sam's Book Reviews home">
+                <img src="imgs/logo.svg" alt="" width="130" height="130">
+            </a>
+            <div class="header-navs">
+                <nav class="nav" aria-label="Main navigation">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="admin.html">Admin</a></li>
+                    </ol>
+                </nav>
+            </div>
+        </header>
+
+        <main class="admin-content">
+            <nav class="admin-subnav" aria-label="Administration pages">
+                <ul>
+                    <li><a href="login.html">Log in</a></li>
+                    <li><a href="add-genre.html">Genres</a></li>
+                    <li><a href="add-author.html" aria-current="page">Authors</a></li>
+                    <li><a href="add-review.html">Reviews</a></li>
+                </ul>
+            </nav>
+            <h1>Add an Author</h1>
+            <p id="admin-message" data-page-status role="status" aria-live="polite">Checking your sign-in…</p>
+            <button type="button" id="sign-out-button" hidden>Sign out</button>
+            <form class="admin-form" id="author-form">
+                <label for="author-name">
+                    Author name
+                    <input id="author-name" name="name" type="text" maxlength="120" required>
+                </label>
+                <button type="submit" id="save-button">Add author</button>
+                <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+            </form>
+            <section class="admin-list-section" aria-labelledby="authors-heading">
+                <h2 id="authors-heading">Authors already added</h2>
+                <p id="authors-list-status" role="status" aria-live="polite">Loading authors…</p>
+                <ul class="admin-record-list" id="authors-list"></ul>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

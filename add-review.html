@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Add Review | Sam's Book Reviews</title>
+    <link rel="stylesheet" href="css/styles.css" type="text/css">
+    <script type="module" src="js/add-review.js"></script>
+</head>
+<body>
+    <div class="wrapper">
+        <header class="header">
+            <a class="site-logo" href="index.html" aria-label="Sam's Book Reviews home">
+                <img src="imgs/logo.svg" alt="" width="130" height="130">
+            </a>
+            <div class="header-navs">
+                <nav class="nav" aria-label="Main navigation">
+                    <ol>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="admin.html">Admin</a></li>
+                    </ol>
+                </nav>
+            </div>
+        </header>
+
+        <main class="admin-content">
+            <nav class="admin-subnav" aria-label="Administration pages">
+                <ul>
+                    <li><a href="login.html">Log in</a></li>
+                    <li><a href="add-genre.html">Genres</a></li>
+                    <li><a href="add-author.html">Authors</a></li>
+                    <li><a href="add-review.html" aria-current="page">Reviews</a></li>
+                </ul>
+            </nav>
+            <h1>Add a Review</h1>
+            <p id="admin-message" data-page-status role="status" aria-live="polite">Checking your sign-in…</p>
+            <button type="button" id="sign-out-button" hidden>Sign out</button>
+            <form class="admin-form" id="review-form">
+                <input id="review-id" name="review-id" type="hidden">
+                <label for="title">
+                    Book title
+                    <input id="title" name="title" type="text" maxlength="200" required>
+                </label>
+                <label for="author-search">
+                    Author
+                    <input id="author-search" type="search" list="author-options" autocomplete="off"
+                        placeholder="Start typing an author name" aria-describedby="author-help" required>
+                    <datalist id="author-options"></datalist>
+                    <input id="author-id" name="author" type="hidden">
+                    <span id="author-help">Choose an author from the suggestions.</span>
+                </label>
+                <fieldset class="genre-fieldset" aria-describedby="genre-help">
+                    <legend>Genres</legend>
+                    <p id="genre-help">Search for a genre and add as many as needed.</p>
+                    <div class="genre-search-row">
+                        <input id="genre-search" type="search" list="genre-options" autocomplete="off"
+                            placeholder="Start typing a genre" aria-describedby="genre-help genre-search-status"
+                            disabled>
+                        <datalist id="genre-options"></datalist>
+                        <button type="button" id="add-genre-button" disabled>Add genre</button>
+                    </div>
+                    <p id="genre-search-status" class="genre-search-status" role="status" aria-live="polite"></p>
+                    <ul class="selected-genres" id="selected-genres" aria-label="Selected genres"></ul>
+                </fieldset>
+                <label for="rating">
+                    Rating
+                    <select id="rating" name="rating" required>
+                        <option value="">Choose a rating</option>
+                        <option value="1">1 / 5</option>
+                        <option value="2">2 / 5</option>
+                        <option value="3">3 / 5</option>
+                        <option value="4">4 / 5</option>
+                        <option value="5">5 / 5</option>
+                    </select>
+                </label>
+                <label for="review">
+                    Review
+                    <textarea id="review" name="review" rows="8" maxlength="10000" required></textarea>
+                </label>
+                <label for="date">
+                    Date
+                    <input id="date" name="date" type="date" required>
+                </label>
+                <button type="submit" id="save-button" disabled>Add review</button>
+                <button type="button" id="cancel-edit-button" hidden>Cancel editing</button>
+                <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+            </form>
+            <section class="admin-list-section" aria-labelledby="reviews-heading">
+                <h2 id="reviews-heading">Reviews already posted</h2>
+                <p id="reviews-list-status" role="status" aria-live="polite">Loading reviews…</p>
+                <ul class="review-edit-list" id="reviews-edit-list"></ul>
+            </section>
+        </main>
+    </div>
+</body>
+</html>

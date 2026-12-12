@@ -1,0 +1,525 @@
+/* Imports */
+@import url('https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&family=Unica+One&display=swap');
+
+/* Variables */
+:root {
+    --dark-green:#243E36;
+    --med-green:#7CA982;
+    --light-green:#F1F7ED;
+}
+
+
+/* Global */
+html {
+    background-color: var(--light-green);
+    font-family: "Crimson Text", serif;
+    font-size: 1.2em;
+    line-height: 1.5;
+}
+
+body {
+    margin: 0;
+}
+
+p {
+    margin: 0 0 1em;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+h1, h2, h3 {
+    font-family: "Unica One", sans-serif;
+    line-height: 1.2;
+    margin: 0;
+}
+
+a {
+    text-decoration: none;
+    color: #fff;
+}
+
+span {
+    font-style: italic;
+}
+
+/* Structure */
+.wrapper {
+    width: 75%;
+    border: 5px solid var(--dark-green);
+    border-bottom: none;
+    margin: 0 auto;
+    background-color: var(--light-green);
+    min-height: 100vh;
+}
+
+.header {
+    position: relative;
+    height: 30vh;
+    background: var(--dark-green);
+    display: flex;
+    align-items: flex-end;
+    justify-content: flex-end;
+    padding: 0 16px 16px;
+}
+
+.site-logo {
+    position: absolute;
+    bottom: 16px;
+    left: 24px;
+    display: block;
+    width: 130px;
+    height: 130px;
+}
+
+.site-logo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+}
+
+.header-navs {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-end;
+    gap: 8px;
+}
+
+.nav {
+    text-align: right;
+}
+
+.nav ol {
+    margin: 0;
+    padding: 0;
+}
+
+.nav ol li {
+    display: inline-block;
+    margin: 10px;
+}
+
+.nav ol li a {
+    font-family: "Unica One", sans-serif;
+    color: #fff;
+    font-size: 1.6em;
+    padding: 10px;
+}
+
+.nav ol li a:hover {
+    background-color: var(--med-green);
+    color: var(--dark-green);
+}
+
+.header-navs .nav a[aria-current="page"] {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+}
+
+.admin-subnav ul {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-start;
+    gap: 16px;
+    margin: 0;
+    margin-bottom: 24px;
+    padding: 0;
+    list-style: none;
+}
+
+.admin-subnav a {
+    color: var(--dark-green);
+    font-family: "Crimson Text", serif;
+    font-size: 1.05em;
+    text-underline-offset: 4px;
+    text-decoration-thickness: 1px;
+}
+
+.admin-subnav a:hover,
+.admin-subnav a[aria-current="page"] {
+    text-decoration: underline;
+}
+
+.columns {
+    display: flex;
+}
+
+.left-column {
+    flex: 1;
+}
+
+.about-box {
+    border: 5px solid var(--med-green);
+    margin: 20px;
+    padding: 16px;
+}
+
+.about-box p {
+    margin: 0;
+}
+
+.favs {
+    padding: 0;
+    margin: 0;
+}
+
+.favs li {
+    display: inline-block;
+    padding: 5px 10px;
+    margin: 4px;
+    background-color: var(--med-green);
+    border-radius: 30px;
+    color: #fff;
+}
+
+#outlined li {
+    background-color: var(--light-green);
+    border: solid var(--med-green) 3px;
+    color: #000;
+}
+
+.right-column {
+    flex: 2;
+}
+
+.main {
+    padding-right: 10px;
+}
+
+.main h1 {
+    padding: 18px 10px;
+}
+
+#reviews-status {
+    margin: 0;
+    padding: 0 10px;
+}
+
+.review-box {
+    padding: 18px 10px;
+}
+
+.review-box > :last-child {
+    margin-bottom: 0;
+}
+
+.review-box .favs {
+    margin: 0.5em 0 1em;
+}
+
+.stars {
+    display: flex;
+    gap: 4px;
+}
+
+.stars img {
+    width: 24px;
+    height: 24px;
+}
+
+.stars img.unfilled {
+    opacity: 0.2;
+}
+
+.review-text {
+    white-space: pre-wrap;
+}
+
+.review-date {
+    font-size: 0.8em;
+    color: #434343;
+}
+
+.review-divider {
+    border: 0;
+    border-top: 1px solid var(--med-green);
+    margin: 12px 10px;
+}
+
+.login-content {
+    max-width: 520px;
+    margin: 48px auto;
+    padding: 0 24px;
+}
+
+.login-content h1 {
+    margin-top: 0;
+}
+
+.login-form {
+    display: grid;
+    gap: 16px;
+}
+
+.login-form label {
+    display: grid;
+    gap: 6px;
+}
+
+.login-form input {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--med-green);
+    border-radius: 2px;
+    background: #fff;
+    font: inherit;
+}
+
+.login-form button,
+.admin-content button {
+    justify-self: start;
+    padding: 10px 18px;
+    border: 0;
+    background: var(--dark-green);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.login-form button:hover,
+.admin-content button:hover {
+    background: var(--med-green);
+    color: var(--dark-green);
+}
+
+.login-form button:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
+.form-message {
+    min-height: 1.5em;
+}
+
+.admin-content {
+    margin: 48px 24px;
+}
+
+.admin-links {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+    gap: 16px;
+    margin-top: 32px;
+}
+
+.admin-link-card {
+    display: block;
+    padding: 18px;
+    border: 3px solid var(--med-green);
+    color: var(--dark-green);
+}
+
+.admin-link-card:hover {
+    background: var(--med-green);
+}
+
+.admin-link-card h2 {
+    margin-top: 0;
+}
+
+.admin-form {
+    display: grid;
+    gap: 18px;
+    max-width: 650px;
+    margin-top: 28px;
+}
+
+.admin-form label {
+    display: grid;
+    gap: 6px;
+}
+
+.admin-form input,
+.admin-form select,
+.admin-form textarea {
+    width: 100%;
+    padding: 10px;
+    border: 2px solid var(--med-green);
+    border-radius: 2px;
+    background: #fff;
+    font: inherit;
+}
+
+.genre-fieldset {
+    min-width: 0;
+    margin: 0;
+    padding: 12px;
+    border: 2px solid var(--med-green);
+}
+
+.genre-fieldset legend {
+    padding: 0 6px;
+}
+
+.genre-fieldset p {
+    margin-top: 0;
+}
+
+.genre-search-row {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+}
+
+.genre-search-row input {
+    flex: 1;
+    min-width: 0;
+}
+
+.genre-search-status:empty {
+    display: none;
+}
+
+.genre-search-status {
+    margin: 8px 0 0;
+}
+
+.selected-genres {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin: 12px 0 0;
+    padding: 0;
+    list-style: none;
+}
+
+.selected-genres li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 10px;
+    border-radius: 20px;
+    background: var(--med-green);
+    color: #fff;
+}
+
+.selected-genres .genre-chip-label {
+    font-style: normal;
+}
+
+.admin-form .genre-chip-remove {
+    padding: 0 2px;
+    border: 0;
+    background: transparent;
+    color: inherit;
+    font-size: 1.2em;
+    line-height: 1;
+}
+
+.admin-form .genre-chip-remove:hover {
+    background: transparent;
+    color: var(--dark-green);
+}
+
+.admin-form button {
+    justify-self: start;
+    padding: 10px 18px;
+    border: 0;
+    background: var(--dark-green);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.admin-form button:hover {
+    background: var(--med-green);
+    color: var(--dark-green);
+}
+
+.admin-form button:disabled {
+    cursor: wait;
+    opacity: 0.65;
+}
+
+.admin-list-section {
+    max-width: 650px;
+    margin-top: 40px;
+    padding-top: 24px;
+    border-top: 2px solid var(--med-green);
+}
+
+.admin-list-section h2 {
+    margin-bottom: 14px;
+}
+
+.admin-record-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.admin-record-list li {
+    padding: 8px 12px;
+    border-bottom: 1px solid var(--med-green);
+}
+
+.admin-record-list li:last-child {
+    border-bottom: 0;
+}
+
+.review-edit-list {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.review-edit-list li {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+    padding: 12px;
+    border-bottom: 1px solid var(--med-green);
+}
+
+.review-edit-list li:last-child {
+    border-bottom: 0;
+}
+
+.review-edit-list li div {
+    display: grid;
+    gap: 4px;
+}
+
+.review-edit-list li span {
+    color: #5c625c;
+    font-size: 0.9em;
+}
+
+.review-edit-button {
+    flex-shrink: 0;
+    padding: 8px 14px;
+    border: 0;
+    background: var(--dark-green);
+    color: #fff;
+    font: inherit;
+    cursor: pointer;
+}
+
+.review-edit-button:hover {
+    background: var(--med-green);
+    color: var(--dark-green);
+}
+
+@media (max-width: 760px) {
+    .wrapper {
+        width: 95%;
+    }
+
+    .columns {
+        display: block;
+    }
+
+    .header {
+        padding-right: 8px;
+    }
+
+    .nav ol li {
+        margin: 4px;
+    }
+
+    .nav ol li a {
+        font-size: 1.2em;
+    }
+}
